@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRAVEL WEBSITE</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <ul type="circle">
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html">Home</a></li>
+  </ul>
+
+  <div class="contact-container">
+    <form action="submit_form.php" method="post">
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" required />
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email" required />
+
+      <div class="gender">
+        <label>Gender:</label>
+        <label for="male"><input type="radio" id="male" name="gender" value="male" /> Male</label>
+        <label for="female"><input type="radio" id="female" name="gender" value="female" /> Female</label>
+      </div>
+
+      <label for="Country">Select Country:</label>
+      <select id="country" name="country">
+        <option value="USA">United States of America</option>
+        <option value="France">France</option>
+        <option value="India">India</option>
+        <option value="Spain">Spain</option>
+        <option value="Chicago">Chicago</option>
+      </select>
+
+      <label for="message">Your Message:</label>
+      <textarea id="message" name="message" rows="4" cols="40"></textarea>
+
+      <input type="submit" value="Submit" class="btn" />
+      <input type="reset" value="Reset" class="btn reset" />
+    </form>
+
+    <div class="contact-info">
+      <h1>Our Contact Details</h1>
+      <p><b>Email:</b> 
+        <a href="mailto:travezo@tour.com" style="text-decoration: underline;">travezo@tour.com</a>
+      </p>
+      <p><b>Contact Number:</b> 
+        <a href="tel:+918000708090" style="text-decoration: underline;">+91 8000708090</a>
+      </p>
+      <p>For more information contact us anytime!</p>
+    </div>
+  </div>
+
+  <h2 style="text-align:center;">Social Media Links</h2>
+  <div class="social-links">
+    <a href="https://www.instagram.com/travel?igsh=MXJ6dm93dWlndHA3dA==" target="_blank">
+      <i class="fab fa-instagram"></i> Instagram
+    </a>
+    <a href="https://collabcreations.webflow.io/?fbclid=PAZXh0bgNhZW0CMTEAAacZy1Rsrx4ZPOnzChuIKGb45pNoWXYtNPhWTDy1Eis_OdVqirAc-4aYQB7R8A_aem_10nfEu7AI9Mqpe-_X817Wg" target="_blank">
+      <i class="fab fa-twitter"></i> Twitter
+    </a>
+  </div>
+  <footer>
+    <p>© 2025 TRAVEZO | Your Journey, Your Story</p>
+  </footer>
+</body>
+</html>
